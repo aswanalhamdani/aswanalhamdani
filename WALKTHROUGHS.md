@@ -1,5 +1,7 @@
 # Four guided demos
 
+Original project by Aswan Alhamdani — [AswanAlhamdani.com](https://aswanalhamdani.com/)
+
 These examples use fictional data. No payment, inventory update or calendar booking is sent to a business.
 
 ## [CatalogIQ](https://aswanalhamdani.github.io/catalogiq-shopify-toolkit/) · Investigate one discrepancy

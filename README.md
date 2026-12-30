@@ -1,5 +1,7 @@
 ![Aswan Alhamdani · Ecommerce development, storefronts and ERP integration](banner.png)
 
+Original project by Aswan Alhamdani — [AswanAlhamdani.com](https://aswanalhamdani.com/)
+
 [Portfolio](https://aswanalhamdani.com/) · [LinkedIn](https://www.linkedin.com/in/aswan-alhamdani/) · [Demo walkthroughs](WALKTHROUGHS.md) · [Engineering decisions](ENGINEERING.md)
 
 I’ve worked in ecommerce since 2010. I led four Magento migrations and connected three storefronts to Epicor through Celigo, automating orders, inventory, pricing and shipments. I’ve also managed the ecommerce budget and directed external specialists across development projects.
@@ -40,3 +42,7 @@ The [10,000-variant benchmark](https://github.com/aswanalhamdani/catalogiq-shopi
 [CatalogIQ activity](https://github.com/aswanalhamdani/catalogiq-shopify-toolkit/commits/main/) · [ReserveFlow checks](https://github.com/aswanalhamdani/reserveflow-commerce-orchestration/actions) · [Public contributions](https://github.com/aswanalhamdani#js-contribution-activity)
 
 **Platforms and tools** · Shopify, Magento, NetSuite, Epicor, Celigo, PHP and JavaScript
+
+## License
+
+Original documentation is covered by the [Aswan Alhamdani Visible Attribution License 1.0](LICENSE). Keep the linked credit visible. Images, personal identity, third-party assets and linked projects are excluded.

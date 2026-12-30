@@ -1,5 +1,7 @@
 # Three ecommerce decisions
 
+Original project by Aswan Alhamdani — [AswanAlhamdani.com](https://aswanalhamdani.com/)
+
 ## 1. What should stop an inventory update?
 
 A matching SKU is only the first check. Match the inventory item to the correct location and verify that both counts represent available stock from comparable times. An old export can make a legitimate sale look like a discrepancy.
