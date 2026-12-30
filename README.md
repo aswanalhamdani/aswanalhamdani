@@ -10,6 +10,8 @@ I’ve worked in ecommerce since 2010. I led four Magento migrations and connect
 
 In automotive ecommerce, I work on a question that follows the customer all the way to checkout. **If the shopper changes trucks, which parts still fit, and what happens to the deposits?**
 
+[**Watch the 1:59 fitment demo on YouTube**](https://www.youtube.com/watch?v=6yCmwO3tVbM) · I switch a 2026 Ram 2500 from the Cummins to the HEMI with a sample turbo in the cart, then remove its catalog record to test how the store handles missing data.
+
 ## Start with CatalogIQ
 
 [**Open the live audit**](https://aswanalhamdani.github.io/catalogiq-shopify-toolkit/) · [Source](https://github.com/aswanalhamdani/catalogiq-shopify-toolkit) · [Fictional sample files](https://github.com/aswanalhamdani/catalogiq-shopify-toolkit/raw/main/catalogiq-samples.zip)
