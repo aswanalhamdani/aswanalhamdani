@@ -1,23 +1,37 @@
-# Hi, I’m Aswan Alhamdani
+![Aswan Alhamdani · Ecommerce development, storefronts and ERP integration](banner.png)
 
-I’ve worked in ecommerce since 2010. I build storefronts and connect them to the systems that manage products, pricing, inventory and orders.
+[Portfolio](https://aswanalhamdani.com/) · [LinkedIn](https://www.linkedin.com/in/aswan-alhamdani/) · [Demo walkthroughs](WALKTHROUGHS.md) · [Engineering decisions](ENGINEERING.md)
 
-[Portfolio](https://aswanalhamdani.com/) · [Interactive storefront](https://aswanalhamdani.com/lab/) · [ERP recovery simulator](https://aswanalhamdani.com/operations/)
+I’ve worked in ecommerce since 2010. I led four Magento migrations and connected three storefronts to Epicor through Celigo, automating orders, inventory, pricing and shipments. I’ve also managed the ecommerce budget and directed external specialists across development projects.
 
-## Professional experience
+In automotive ecommerce, I work on a question that follows the customer all the way to checkout. **If the shopper changes trucks, which parts still fit, and what happens to the deposits?**
 
-- **Ecommerce development** — I led ecommerce across three brands, migrated storefronts to Magento and launched a new store on Magento 2.
-- **ERP integration** — I used Celigo to connect Magento with Epicor and automate order transfers, inventory updates, dealer pricing and shipping data across three stores.
-- **Automotive ecommerce** — I’ve worked on vehicle fitment selectors, product data quality in NetSuite and Shopify cart logic that keeps a core deposit tied to the part it belongs to.
+## Start with CatalogIQ
 
-## Ecommerce engineering demos
+[**Open the live audit**](https://aswanalhamdani.github.io/catalogiq-shopify-toolkit/) · [Source](https://github.com/aswanalhamdani/catalogiq-shopify-toolkit) · [Fictional sample files](https://github.com/aswanalhamdani/catalogiq-shopify-toolkit/raw/main/catalogiq-samples.zip)
 
-**What happens when a shopper changes vehicles after adding a part to the cart?** Start with [Shift Parts](https://github.com/aswanalhamdani/shift-parts) to explore how vehicle fitment, core deposits and inventory checks work together.
+Shopify shows 12 units. The ERP says 16. Before anyone changes stock, check the location, the age of each count and the item identity. [See what changed after a simulated recount](https://github.com/aswanalhamdani/catalogiq-shopify-toolkit/blob/main/comparison.json).
 
-| Scenario | Project |
-| --- | --- |
-| The storefront and warehouse disagree about stock. | [CatalogIQ](https://github.com/aswanalhamdani/catalogiq-shopify-toolkit) compares Shopify catalog data with ERP inventory and flags discrepancies for review. |
-| A customer pays a deposit, then the calendar times out. | [ReserveFlow](https://github.com/aswanalhamdani/reserveflow-commerce-orchestration) models reservation holds, remaining balances and recovery after a failed sync. [Try the demo](https://aswanalhamdani.github.io/reserveflow-commerce-orchestration/) |
-| A product fits, but the selected variant doesn’t. | [Commerce Lab](https://github.com/aswanalhamdani/commerce-lab) includes a variant compatibility checker alongside four other JavaScript demos. |
+The [10,000-variant benchmark](https://github.com/aswanalhamdani/catalogiq-shopify-toolkit/blob/main/benchmark-recheck.json) caught all 100 planted inventory differences. The demos use fictional data. Test results describe the examples only.
 
-The demos use fictional data.
+## Explore the other projects
+
+| Business question | Try it | Review the implementation |
+| --- | --- | --- |
+| What if a part fits the first truck but not the next? | [Shift Parts](https://aswanalhamdani.com/lab/) | [Fitment and core deposits](https://github.com/aswanalhamdani/shift-parts) |
+| A deposit cleared but the calendar timed out. Who needs to act? | [ReserveFlow](https://aswanalhamdani.github.io/reserveflow-commerce-orchestration/) | [Order and booking states](https://github.com/aswanalhamdani/reserveflow-commerce-orchestration) |
+| When should a failed job stop retrying? | [Commerce Lab](https://github.com/aswanalhamdani/commerce-lab) | [Five JavaScript experiments](https://github.com/aswanalhamdani/commerce-lab/blob/main/engine.js) |
+
+## Engineering notes
+
+- [Recheck fitment when a buyer changes trucks](https://aswanalhamdani.com/notes/fitment)
+- [Recover an order after a lost acknowledgment](https://aswanalhamdani.com/notes/integration)
+- [Walk through ERP recovery](https://aswanalhamdani.com/operations/)
+
+## Current engineering checks
+
+[![CatalogIQ checks](https://github.com/aswanalhamdani/catalogiq-shopify-toolkit/actions/workflows/verify.yml/badge.svg?branch=main)](https://github.com/aswanalhamdani/catalogiq-shopify-toolkit/actions/workflows/verify.yml) [![Shift Parts checks](https://github.com/aswanalhamdani/shift-parts/actions/workflows/verify.yml/badge.svg?branch=main)](https://github.com/aswanalhamdani/shift-parts/actions/workflows/verify.yml) [![Commerce Lab checks](https://github.com/aswanalhamdani/commerce-lab/actions/workflows/verify.yml/badge.svg?branch=main)](https://github.com/aswanalhamdani/commerce-lab/actions/workflows/verify.yml)
+
+[CatalogIQ activity](https://github.com/aswanalhamdani/catalogiq-shopify-toolkit/commits/main/) · [ReserveFlow checks](https://github.com/aswanalhamdani/reserveflow-commerce-orchestration/actions) · [Public contributions](https://github.com/aswanalhamdani#js-contribution-activity)
+
+**Platforms and tools** · Shopify, Magento, NetSuite, Epicor, Celigo, PHP and JavaScript
