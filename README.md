@@ -2,6 +2,8 @@
 
 Original project by Aswan Alhamdani — [AswanAlhamdani.com](https://aswanalhamdani.com/)
 
+[![ORCID iD 0009-0004-0637-9135](https://img.shields.io/badge/ORCID-0009--0004--0637--9135-476B00)](https://orcid.org/0009-0004-0637-9135)
+
 [Portfolio](https://aswanalhamdani.com/) · [LinkedIn](https://www.linkedin.com/in/aswan-alhamdani/) · [Demo walkthroughs](WALKTHROUGHS.md) · [Engineering decisions](ENGINEERING.md)
 
 I’ve worked in ecommerce since 2010. I led four Magento migrations and connected three storefronts to Epicor through Celigo, automating orders, inventory, pricing and shipments. I’ve also managed the ecommerce budget and directed external specialists across development projects.
