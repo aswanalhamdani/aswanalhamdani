@@ -1,16 +1,13 @@
-## Hi there 👋
+# Ecommerce engineering demos
 
-<!--
-**aswanalhamdani/aswanalhamdani** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**What happens when a shopper changes vehicles after adding a part to the cart?** Start with [Shift Parts](https://github.com/aswanalhamdani/shift-parts) to explore how vehicle fitment, core deposits and inventory checks work together.
 
-Here are some ideas to get you started:
+## Explore by problem
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+| Scenario | Project |
+| --- | --- |
+| The storefront and warehouse disagree about stock. | [CatalogIQ](https://github.com/aswanalhamdani/catalogiq-shopify-toolkit) compares Shopify catalog data with ERP inventory and flags discrepancies for review. |
+| A customer pays a deposit, then the calendar times out. | [ReserveFlow](https://github.com/aswanalhamdani/reserveflow-commerce-orchestration) models reservation holds, remaining balances and recovery after a failed sync. |
+| A product fits, but the selected variant doesn’t. | [Commerce Lab](https://github.com/aswanalhamdani/commerce-lab) includes a variant compatibility checker alongside four other JavaScript demos. |
+
+The demos use fictional data.
