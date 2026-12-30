@@ -22,6 +22,11 @@ The [10,000-variant benchmark](https://github.com/aswanalhamdani/catalogiq-shopi
 | A deposit cleared but the calendar timed out. Who needs to act? | [ReserveFlow](https://aswanalhamdani.github.io/reserveflow-commerce-orchestration/) | [Order and booking states](https://github.com/aswanalhamdani/reserveflow-commerce-orchestration) |
 | When should a failed job stop retrying? | [Commerce Lab](https://github.com/aswanalhamdani/commerce-lab) | [Five JavaScript experiments](https://github.com/aswanalhamdani/commerce-lab/blob/main/engine.js) |
 
+## Tools for store owners
+
+- [Ecommerce Growth Diagnostic](https://github.com/aswanalhamdani/ecommerce-growth-diagnostic-tool) · Would 24 more orders cover the cost of free shipping? Change the shipping fee and compare the break-even volume.
+- [Agent-Ready Commerce Validator](https://github.com/aswanalhamdani/agent-ready-commerce-validator) · Should a shopping assistant order a $4,114 turbo? Test the engine match, stock and core deposit against six fictional orders.
+
 ## Engineering notes
 
 - [Recheck fitment when a buyer changes trucks](https://aswanalhamdani.com/notes/fitment)
