@@ -20,6 +20,15 @@ Shopify shows 12 units. The ERP says 16. Before anyone changes stock, check the 
 
 The [10,000-variant benchmark](https://github.com/aswanalhamdani/catalogiq-shopify-toolkit/blob/main/benchmark-recheck.json) caught all 100 planted inventory differences. The demos use fictional data. Test results describe the examples only.
 
+## Open-source contributions
+
+A merchant uploads a CSV to update stock. What happens if a cell is blank, a column is missing or a row has an extra comma?
+
+I submitted two pull requests to WooCommerce. Follow the links for the current review status.
+
+- **[Zero, blank or omitted? · #72863](https://github.com/woocommerce/woocommerce/pull/72863)** — I submitted regression tests for a product starting with five units. A zero keeps tracking on and sets the count to zero. A blank turns tracking off. Leaving out the stock column preserves the original five units.
+- **[Catch a mismatched row before import · #72885](https://github.com/woocommerce/woocommerce/pull/72885)** — I proposed checking column counts before the merchant maps the file. The preview reports the first mismatch and both counts. It reads the full file but keeps just one sample row in memory.
+
 ## Explore the other projects
 
 | Business question | Try it | Review the implementation |
